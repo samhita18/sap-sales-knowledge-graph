@@ -1,0 +1,501 @@
+material_id,material_name,category,unit,price,stock_qty
+MAT00001,Shredder Standard-1,Office,KG,4626,3399
+MAT00002,Base Industrial-2,Chemicals,PCS,2517,2445
+MAT00003,Scanner Advanced-3,Office,LTR,7416,4412
+MAT00004,Tape Premium-4,Packaging,ROLL,982,2636
+MAT00005,Valve Basic-5,Mechanical,MTR,13960,357
+MAT00006,Acid Basic-6,Chemicals,ROLL,5636,1246
+MAT00007,Cardboard Box Standard-7,Packaging,SET,1831,822
+MAT00008,Bubble Wrap Advanced-8,Packaging,PCS,1529,1180
+MAT00009,Shrink Film Plus-9,Packaging,DRUM,1650,2171
+MAT00010,Dye Basic-10,Chemicals,KG,7177,2691
+MAT00011,Sand Basic-11,Raw Materials,SET,21538,3997
+MAT00012,Paper Ream Plus-12,Office,MTR,10440,2354
+MAT00013,Bearing Basic-13,Mechanical,KG,21266,823
+MAT00014,Shrink Film Industrial-14,Packaging,PCS,144,2657
+MAT00015,Monitor Premium-15,Electronics,SET,117901,1192
+MAT00016,Bolt Set Basic-16,Mechanical,LTR,6070,1434
+MAT00017,RAM Basic-17,Electronics,MTR,135460,4777
+MAT00018,Valve Advanced-18,Mechanical,BOX,15559,2091
+MAT00019,Iron Ore Advanced-19,Raw Materials,BOX,23203,4477
+MAT00020,Bearing Advanced-20,Mechanical,SET,19753,2450
+MAT00021,Fabric Roll Industrial-21,Raw Materials,DRUM,28698,2474
+MAT00022,Gear Advanced-22,Mechanical,KG,8272,3124
+MAT00023,Marker Set Industrial-23,Office,BOX,459,3242
+MAT00024,Solvent Pro-24,Chemicals,DRUM,7022,2344
+MAT00025,Flange Premium-25,Mechanical,MTR,21360,1557
+MAT00026,Whiteboard Standard-26,Office,KG,14901,322
+MAT00027,Acid Pro-27,Chemicals,SET,6199,1076
+MAT00028,Monitor Premium-28,Electronics,ROLL,51042,1644
+MAT00029,Bolt Set Premium-29,Mechanical,BOX,5891,2105
+MAT00030,Label Roll Premium-30,Packaging,KG,1009,616
+MAT00031,Valve Basic-31,Mechanical,SET,3459,3232
+MAT00032,Monitor Plus-32,Electronics,DRUM,101622,2147
+MAT00033,Chair Premium-33,Office,KG,11156,1915
+MAT00034,Cardboard Box Premium-34,Packaging,MTR,1376,517
+MAT00035,Clay Industrial-35,Raw Materials,ROLL,4823,1145
+MAT00036,Laptop Industrial-36,Electronics,DRUM,35440,796
+MAT00037,Bolt Set Standard-37,Mechanical,ROLL,15364,3039
+MAT00038,Sand Basic-38,Raw Materials,LTR,14594,811
+MAT00039,Crate Basic-39,Packaging,BOX,117,3035
+MAT00040,Shaft Advanced-40,Mechanical,MTR,12384,813
+MAT00041,Glass Sheet Premium-41,Raw Materials,PCS,14046,2260
+MAT00042,Bearing Advanced-42,Mechanical,KG,22217,1737
+MAT00043,Plastic Pellet Pro-43,Raw Materials,PCS,26781,2732
+MAT00044,Gasket HD-44,Mechanical,KG,18660,1697
+MAT00045,File Cabinet HD-45,Office,SET,12787,1208
+MAT00046,Paper Ream Industrial-46,Office,LTR,2229,4425
+MAT00047,Lubricant Plus-47,Chemicals,PCS,1279,121
+MAT00048,Coating Premium-48,Chemicals,PCS,1627,2173
+MAT00049,Router Basic-49,Electronics,KG,21661,3901
+MAT00050,Tape Plus-50,Packaging,DRUM,1081,1814
+MAT00051,Paper Ream Industrial-51,Office,DRUM,10640,255
+MAT00052,Webcam Basic-52,Electronics,ROLL,33301,4016
+MAT00053,Clay Plus-53,Raw Materials,KG,11554,4983
+MAT00054,Bearing Standard-54,Mechanical,BOX,20957,4795
+MAT00055,Marker Set Basic-55,Office,BOX,7533,4141
+MAT00056,Chair Plus-56,Office,KG,14072,4516
+MAT00057,Rubber Block Basic-57,Raw Materials,DRUM,8487,3389
+MAT00058,Acid Basic-58,Chemicals,ROLL,6176,778
+MAT00059,Polymer Premium-59,Chemicals,BOX,3266,1250
+MAT00060,Clay Plus-60,Raw Materials,KG,28255,699
+MAT00061,Keyboard Plus-61,Electronics,SET,39108,4557
+MAT00062,RAM Premium-62,Electronics,KG,112691,2896
+MAT00063,Fabric Roll Pro-63,Raw Materials,BOX,20674,2559
+MAT00064,Adhesive HD-64,Chemicals,LTR,5579,3950
+MAT00065,Bearing Premium-65,Mechanical,SET,4264,2282
+MAT00066,File Cabinet Basic-66,Office,PCS,10077,2190
+MAT00067,Router Industrial-67,Electronics,BOX,94082,2875
+MAT00068,Router Standard-68,Electronics,ROLL,23241,1162
+MAT00069,Iron Ore Plus-69,Raw Materials,MTR,13327,3439
+MAT00070,Tape Standard-70,Packaging,SET,688,2657
+MAT00071,Scanner Plus-71,Office,PCS,2649,1289
+MAT00072,Paper Ream Plus-72,Office,BOX,7359,3473
+MAT00073,Crate Advanced-73,Packaging,ROLL,609,1765
+MAT00074,Printer Ink Premium-74,Office,ROLL,1916,2320
+MAT00075,Plastic Pellet Advanced-75,Raw Materials,BOX,2488,1806
+MAT00076,Crate Pro-76,Packaging,PCS,468,2469
+MAT00077,Gasket Industrial-77,Mechanical,BOX,11251,982
+MAT00078,Webcam Basic-78,Electronics,LTR,38865,3114
+MAT00079,File Cabinet Premium-79,Office,KG,6605,346
+MAT00080,Cardboard Box Advanced-80,Packaging,KG,1815,2564
+MAT00081,Chair Basic-81,Office,ROLL,4843,943
+MAT00082,Cardboard Box Premium-82,Packaging,LTR,1691,3769
+MAT00083,Glass Sheet Plus-83,Raw Materials,ROLL,28672,867
+MAT00084,Gear Basic-84,Mechanical,KG,13468,2541
+MAT00085,Glass Sheet HD-85,Raw Materials,SET,26530,1377
+MAT00086,SSD Plus-86,Electronics,MTR,96586,2876
+MAT00087,Aluminum Sheet HD-87,Raw Materials,KG,5798,2096
+MAT00088,Gasket Standard-88,Mechanical,KG,6304,4047
+MAT00089,Crate Advanced-89,Packaging,SET,1819,2589
+MAT00090,Shaft Plus-90,Mechanical,DRUM,14990,2480
+MAT00091,Dye Pro-91,Chemicals,SET,4356,607
+MAT00092,Acid Advanced-92,Chemicals,PCS,666,3020
+MAT00093,Adhesive Plus-93,Chemicals,ROLL,3990,4754
+MAT00094,Paper Ream Advanced-94,Office,MTR,5367,4956
+MAT00095,Drum Standard-95,Packaging,PCS,972,847
+MAT00096,Adhesive Standard-96,Chemicals,PCS,2229,3586
+MAT00097,Drum Standard-97,Packaging,SET,813,2317
+MAT00098,Foam Sheet Premium-98,Packaging,PCS,1666,2741
+MAT00099,UPS Plus-99,Electronics,ROLL,79487,2064
+MAT00100,Plastic Pellet Standard-100,Raw Materials,SET,3670,4773
+MAT00101,Aluminum Sheet Premium-101,Raw Materials,BOX,22497,3210
+MAT00102,Flange Plus-102,Mechanical,BOX,18814,3085
+MAT00103,Glass Sheet Standard-103,Raw Materials,KG,22168,3468
+MAT00104,Marker Set Pro-104,Office,SET,5160,1476
+MAT00105,Motor Advanced-105,Mechanical,MTR,7923,1126
+MAT00106,Bearing Industrial-106,Mechanical,KG,17135,4421
+MAT00107,Sand Pro-107,Raw Materials,SET,29717,1073
+MAT00108,Chair Standard-108,Office,LTR,3062,1356
+MAT00109,Clay Pro-109,Raw Materials,ROLL,12937,1945
+MAT00110,Crate Industrial-110,Packaging,DRUM,529,4374
+MAT00111,Pump Advanced-111,Mechanical,MTR,12553,4672
+MAT00112,Pouch Industrial-112,Packaging,ROLL,1079,4320
+MAT00113,Shrink Film HD-113,Packaging,LTR,1837,2048
+MAT00114,Webcam Premium-114,Electronics,KG,140242,1021
+MAT00115,Adhesive Standard-115,Chemicals,BOX,3880,4205
+MAT00116,Gear Plus-116,Mechanical,MTR,15282,2863
+MAT00117,Keyboard Pro-117,Electronics,ROLL,136598,3063
+MAT00118,Gear Plus-118,Mechanical,SET,7857,230
+MAT00119,Adhesive Premium-119,Chemicals,LTR,1327,313
+MAT00120,Acid Standard-120,Chemicals,DRUM,3874,43
+MAT00121,Laptop Industrial-121,Electronics,MTR,44195,4495
+MAT00122,Plastic Pellet Basic-122,Raw Materials,KG,26433,2360
+MAT00123,Pump Plus-123,Mechanical,PCS,8313,3439
+MAT00124,Plastic Pellet Advanced-124,Raw Materials,KG,4632,4094
+MAT00125,Shredder Pro-125,Office,MTR,11872,1176
+MAT00126,Polymer Pro-126,Chemicals,SET,2170,4674
+MAT00127,Shrink Film Plus-127,Packaging,SET,188,4309
+MAT00128,Shredder Pro-128,Office,ROLL,14408,3851
+MAT00129,Keyboard Premium-129,Electronics,BOX,9257,2925
+MAT00130,UPS HD-130,Electronics,KG,92167,1092
+MAT00131,UPS Premium-131,Electronics,LTR,126798,3920
+MAT00132,Aluminum Sheet Standard-132,Raw Materials,KG,24463,3749
+MAT00133,Monitor HD-133,Electronics,PCS,57289,343
+MAT00134,Resin Basic-134,Chemicals,DRUM,2275,299
+MAT00135,Rubber Block Industrial-135,Raw Materials,SET,29250,391
+MAT00136,Glass Sheet Industrial-136,Raw Materials,KG,27192,3014
+MAT00137,Foam Sheet Advanced-137,Packaging,ROLL,744,1530
+MAT00138,Pouch Premium-138,Packaging,BOX,1690,676
+MAT00139,Fabric Roll Plus-139,Raw Materials,ROLL,20741,1478
+MAT00140,Whiteboard Premium-140,Office,KG,1411,2686
+MAT00141,Timber Log Industrial-141,Raw Materials,DRUM,20746,3490
+MAT00142,Shaft Premium-142,Mechanical,DRUM,1887,2888
+MAT00143,Chair Industrial-143,Office,PCS,1329,3327
+MAT00144,Base Standard-144,Chemicals,PCS,1369,4977
+MAT00145,Clay Pro-145,Raw Materials,LTR,3203,1933
+MAT00146,Glass Sheet Premium-146,Raw Materials,ROLL,19587,265
+MAT00147,Stapler Advanced-147,Office,SET,6195,3636
+MAT00148,RAM Standard-148,Electronics,SET,109342,2575
+MAT00149,Timber Log HD-149,Raw Materials,KG,1849,1524
+MAT00150,Drum Basic-150,Packaging,KG,586,2132
+MAT00151,Clay HD-151,Raw Materials,BOX,23740,4023
+MAT00152,Bearing Standard-152,Mechanical,KG,15312,1414
+MAT00153,Clay Plus-153,Raw Materials,SET,22883,2846
+MAT00154,Copper Wire Industrial-154,Raw Materials,BOX,28897,1290
+MAT00155,Aluminum Sheet Premium-155,Raw Materials,MTR,4976,1646
+MAT00156,Valve Advanced-156,Mechanical,PCS,12325,4538
+MAT00157,Marker Set Advanced-157,Office,LTR,10126,706
+MAT00158,Monitor Basic-158,Electronics,DRUM,142807,3365
+MAT00159,Crate Plus-159,Packaging,LTR,699,607
+MAT00160,Pouch Premium-160,Packaging,LTR,1848,4516
+MAT00161,Plastic Pellet Standard-161,Raw Materials,LTR,15176,4119
+MAT00162,Server Standard-162,Electronics,BOX,48163,1326
+MAT00163,Coating Premium-163,Chemicals,BOX,7129,646
+MAT00164,Coating Industrial-164,Chemicals,LTR,5320,2480
+MAT00165,Shredder Plus-165,Office,LTR,9796,4756
+MAT00166,Gasket Premium-166,Mechanical,PCS,1429,665
+MAT00167,RAM Industrial-167,Electronics,MTR,114205,248
+MAT00168,Drum Industrial-168,Packaging,BOX,1039,2006
+MAT00169,Fabric Roll Industrial-169,Raw Materials,DRUM,3391,490
+MAT00170,Shaft Basic-170,Mechanical,DRUM,15718,1671
+MAT00171,Dye Standard-171,Chemicals,SET,7257,2615
+MAT00172,Glass Sheet Basic-172,Raw Materials,LTR,25925,3035
+MAT00173,Shredder Plus-173,Office,SET,4060,3821
+MAT00174,Monitor Advanced-174,Electronics,MTR,41930,793
+MAT00175,Monitor Basic-175,Electronics,ROLL,70082,1308
+MAT00176,Dye Premium-176,Chemicals,MTR,6451,1305
+MAT00177,Drum Advanced-177,Packaging,DRUM,1850,2527
+MAT00178,Cardboard Box Plus-178,Packaging,ROLL,1085,3745
+MAT00179,Valve Premium-179,Mechanical,PCS,2156,2304
+MAT00180,Crate Advanced-180,Packaging,BOX,1149,66
+MAT00181,Keyboard Standard-181,Electronics,BOX,100886,3303
+MAT00182,Solvent Basic-182,Chemicals,PCS,4871,4602
+MAT00183,Motor Industrial-183,Mechanical,KG,13159,4130
+MAT00184,Drum Industrial-184,Packaging,KG,313,792
+MAT00185,Tape Premium-185,Packaging,SET,1596,1181
+MAT00186,Flange Basic-186,Mechanical,PCS,1984,318
+MAT00187,Motor Advanced-187,Mechanical,DRUM,5380,4966
+MAT00188,Stapler Premium-188,Office,SET,2762,3219
+MAT00189,Whiteboard Premium-189,Office,DRUM,11711,4611
+MAT00190,Acid Pro-190,Chemicals,SET,2913,897
+MAT00191,Crate Industrial-191,Packaging,PCS,1272,3887
+MAT00192,Dye HD-192,Chemicals,PCS,4980,3935
+MAT00193,Bolt Set Basic-193,Mechanical,LTR,22806,1984
+MAT00194,RAM Plus-194,Electronics,MTR,9964,3612
+MAT00195,Polymer Standard-195,Chemicals,ROLL,5856,1670
+MAT00196,Drum Advanced-196,Packaging,PCS,1495,1131
+MAT00197,File Cabinet Premium-197,Office,DRUM,8709,3086
+MAT00198,Lubricant Advanced-198,Chemicals,SET,4675,2902
+MAT00199,Timber Log Advanced-199,Raw Materials,MTR,9077,2285
+MAT00200,Whiteboard HD-200,Office,BOX,12734,2367
+MAT00201,Rubber Block Advanced-201,Raw Materials,SET,16722,2857
+MAT00202,Whiteboard Industrial-202,Office,KG,9495,4449
+MAT00203,Foam Sheet Premium-203,Packaging,LTR,644,344
+MAT00204,Adhesive Premium-204,Chemicals,DRUM,5573,2100
+MAT00205,Clay HD-205,Raw Materials,MTR,28130,4412
+MAT00206,Base Industrial-206,Chemicals,LTR,1094,4807
+MAT00207,Valve Pro-207,Mechanical,MTR,21404,1907
+MAT00208,Server Basic-208,Electronics,SET,128837,823
+MAT00209,Aluminum Sheet Pro-209,Raw Materials,LTR,14333,3896
+MAT00210,Pallet Industrial-210,Packaging,SET,634,484
+MAT00211,RAM HD-211,Electronics,PCS,50892,3423
+MAT00212,Steel Pipe Basic-212,Mechanical,DRUM,6605,2371
+MAT00213,Laptop Industrial-213,Electronics,KG,92829,2331
+MAT00214,Drum Advanced-214,Packaging,LTR,1792,4130
+MAT00215,Label Roll HD-215,Packaging,KG,727,1331
+MAT00216,Clay Industrial-216,Raw Materials,LTR,1461,2761
+MAT00217,Dye HD-217,Chemicals,LTR,5204,3321
+MAT00218,Drum Premium-218,Packaging,KG,870,781
+MAT00219,Gasket Advanced-219,Mechanical,SET,8628,55
+MAT00220,Polymer HD-220,Chemicals,DRUM,6374,2187
+MAT00221,Resin Pro-221,Chemicals,BOX,5554,2945
+MAT00222,Rubber Block Pro-222,Raw Materials,KG,16250,2513
+MAT00223,Gear Industrial-223,Mechanical,KG,21429,2416
+MAT00224,Dye HD-224,Chemicals,MTR,1294,3917
+MAT00225,Shaft Premium-225,Mechanical,ROLL,23501,4499
+MAT00226,Drum HD-226,Packaging,MTR,1443,4880
+MAT00227,SSD Advanced-227,Electronics,SET,25474,4621
+MAT00228,Laptop HD-228,Electronics,LTR,48132,2687
+MAT00229,Desk Plus-229,Office,MTR,11845,4777
+MAT00230,Bubble Wrap Advanced-230,Packaging,PCS,978,1080
+MAT00231,Chair Advanced-231,Office,PCS,9255,3787
+MAT00232,Timber Log Pro-232,Raw Materials,ROLL,9338,24
+MAT00233,Rubber Block Plus-233,Raw Materials,PCS,14883,2822
+MAT00234,Copper Wire Pro-234,Raw Materials,KG,16468,259
+MAT00235,Polymer Standard-235,Chemicals,LTR,6473,3443
+MAT00236,Polymer Advanced-236,Chemicals,ROLL,3277,657
+MAT00237,Sand Standard-237,Raw Materials,SET,4887,1462
+MAT00238,Chair Standard-238,Office,MTR,13777,28
+MAT00239,Monitor Advanced-239,Electronics,ROLL,144443,3107
+MAT00240,Valve Advanced-240,Mechanical,SET,5583,2258
+MAT00241,Bearing Pro-241,Mechanical,ROLL,20649,128
+MAT00242,Valve Plus-242,Mechanical,KG,19962,275
+MAT00243,Crate Pro-243,Packaging,MTR,1566,362
+MAT00244,Pouch HD-244,Packaging,MTR,1594,462
+MAT00245,Bolt Set Industrial-245,Mechanical,MTR,24470,4719
+MAT00246,Dye Premium-246,Chemicals,MTR,2672,1173
+MAT00247,Sand HD-247,Raw Materials,ROLL,10846,2254
+MAT00248,SSD Standard-248,Electronics,ROLL,134924,384
+MAT00249,Polymer Premium-249,Chemicals,ROLL,3544,1222
+MAT00250,Polymer Standard-250,Chemicals,DRUM,2174,1846
+MAT00251,Lubricant Advanced-251,Chemicals,PCS,4807,3380
+MAT00252,Drum Standard-252,Packaging,ROLL,547,2088
+MAT00253,Motor Plus-253,Mechanical,DRUM,12659,757
+MAT00254,File Cabinet Pro-254,Office,BOX,6279,4955
+MAT00255,Paper Ream Plus-255,Office,MTR,13283,4813
+MAT00256,Sand HD-256,Raw Materials,DRUM,7844,2727
+MAT00257,Solvent HD-257,Chemicals,MTR,6274,961
+MAT00258,Clay HD-258,Raw Materials,MTR,13996,1960
+MAT00259,Marker Set Industrial-259,Office,ROLL,7739,4371
+MAT00260,Glass Sheet Industrial-260,Raw Materials,BOX,12784,4200
+MAT00261,Pouch Plus-261,Packaging,DRUM,1609,2623
+MAT00262,Motor Premium-262,Mechanical,ROLL,1998,4608
+MAT00263,Gasket Pro-263,Mechanical,BOX,18630,4784
+MAT00264,Chair Industrial-264,Office,LTR,3314,2702
+MAT00265,Gear HD-265,Mechanical,DRUM,18543,2765
+MAT00266,Acid Advanced-266,Chemicals,DRUM,1578,2885
+MAT00267,Gasket Advanced-267,Mechanical,LTR,18264,481
+MAT00268,Paper Ream Plus-268,Office,PCS,12622,52
+MAT00269,Shrink Film HD-269,Packaging,KG,1498,1237
+MAT00270,Switch Advanced-270,Electronics,SET,20846,3958
+MAT00271,Clay Pro-271,Raw Materials,PCS,18439,4519
+MAT00272,Cardboard Box Pro-272,Packaging,BOX,1147,2348
+MAT00273,SSD Basic-273,Electronics,LTR,33053,789
+MAT00274,Stapler HD-274,Office,MTR,10254,4312
+MAT00275,Catalyst Industrial-275,Chemicals,ROLL,847,3056
+MAT00276,Pouch HD-276,Packaging,MTR,664,660
+MAT00277,Iron Ore Plus-277,Raw Materials,ROLL,13427,3089
+MAT00278,Desk Pro-278,Office,PCS,11615,1403
+MAT00279,Webcam Basic-279,Electronics,SET,29998,4326
+MAT00280,Switch HD-280,Electronics,DRUM,76065,381
+MAT00281,Monitor Pro-281,Electronics,LTR,87440,128
+MAT00282,Flange Standard-282,Mechanical,ROLL,3021,2451
+MAT00283,Flange HD-283,Mechanical,ROLL,22685,4428
+MAT00284,Polymer Standard-284,Chemicals,KG,4302,2833
+MAT00285,Server Basic-285,Electronics,MTR,24927,2790
+MAT00286,Scanner Basic-286,Office,SET,585,2239
+MAT00287,Pouch HD-287,Packaging,SET,1182,3075
+MAT00288,Shrink Film Basic-288,Packaging,KG,1631,2419
+MAT00289,Bearing Plus-289,Mechanical,BOX,5553,3112
+MAT00290,Aluminum Sheet Basic-290,Raw Materials,SET,12819,872
+MAT00291,Laptop Industrial-291,Electronics,DRUM,99350,2209
+MAT00292,Router Plus-292,Electronics,LTR,117978,3676
+MAT00293,Shredder Basic-293,Office,KG,530,734
+MAT00294,Base Plus-294,Chemicals,SET,7275,3155
+MAT00295,Monitor Basic-295,Electronics,ROLL,27203,4583
+MAT00296,Flange Standard-296,Mechanical,ROLL,6054,1137
+MAT00297,Resin Industrial-297,Chemicals,DRUM,1395,518
+MAT00298,Gear Industrial-298,Mechanical,ROLL,10322,3966
+MAT00299,UPS Industrial-299,Electronics,MTR,134971,4864
+MAT00300,File Cabinet Advanced-300,Office,KG,2319,2495
+MAT00301,Keyboard Premium-301,Electronics,ROLL,91387,3606
+MAT00302,Polymer Standard-302,Chemicals,BOX,2826,4941
+MAT00303,Rubber Block Advanced-303,Raw Materials,SET,6820,3262
+MAT00304,Resin Advanced-304,Chemicals,MTR,2869,3080
+MAT00305,Polymer Premium-305,Chemicals,KG,7835,4619
+MAT00306,Flange Standard-306,Mechanical,PCS,24329,3781
+MAT00307,Rubber Block Advanced-307,Raw Materials,BOX,28239,566
+MAT00308,Pouch Standard-308,Packaging,BOX,545,2069
+MAT00309,Aluminum Sheet Basic-309,Raw Materials,ROLL,3423,3678
+MAT00310,Desk Basic-310,Office,ROLL,9007,301
+MAT00311,Base Plus-311,Chemicals,KG,6499,2033
+MAT00312,Glass Sheet Standard-312,Raw Materials,PCS,19455,3273
+MAT00313,Polymer Plus-313,Chemicals,PCS,1007,2119
+MAT00314,Bolt Set HD-314,Mechanical,DRUM,12759,3204
+MAT00315,Crate Standard-315,Packaging,SET,100,3954
+MAT00316,Monitor Basic-316,Electronics,KG,35426,1160
+MAT00317,Resin Premium-317,Chemicals,DRUM,6624,1694
+MAT00318,Desk Premium-318,Office,DRUM,1699,3589
+MAT00319,Clay Premium-319,Raw Materials,KG,10839,366
+MAT00320,Copper Wire Pro-320,Raw Materials,SET,22232,895
+MAT00321,Aluminum Sheet HD-321,Raw Materials,LTR,19084,1311
+MAT00322,Base Basic-322,Chemicals,DRUM,2099,3318
+MAT00323,Aluminum Sheet Standard-323,Raw Materials,ROLL,13962,239
+MAT00324,Plastic Pellet HD-324,Raw Materials,DRUM,20405,3518
+MAT00325,Cardboard Box HD-325,Packaging,MTR,620,512
+MAT00326,Printer Ink Standard-326,Office,SET,5440,1614
+MAT00327,Bubble Wrap Industrial-327,Packaging,DRUM,1130,2567
+MAT00328,Chair Basic-328,Office,KG,5800,2883
+MAT00329,Crate Standard-329,Packaging,BOX,1931,4834
+MAT00330,Router Premium-330,Electronics,KG,67540,2501
+MAT00331,Router Premium-331,Electronics,LTR,138909,3182
+MAT00332,Crate Standard-332,Packaging,ROLL,916,1521
+MAT00333,Drum Standard-333,Packaging,LTR,1052,2366
+MAT00334,Gasket Premium-334,Mechanical,DRUM,20796,439
+MAT00335,Solvent Advanced-335,Chemicals,LTR,1798,3145
+MAT00336,Shredder Advanced-336,Office,ROLL,11318,4028
+MAT00337,Pouch Advanced-337,Packaging,LTR,219,4631
+MAT00338,Switch Industrial-338,Electronics,PCS,77051,1841
+MAT00339,Whiteboard Standard-339,Office,DRUM,9367,4057
+MAT00340,Shredder Plus-340,Office,KG,4489,4449
+MAT00341,Base Pro-341,Chemicals,DRUM,4675,1790
+MAT00342,Bubble Wrap HD-342,Packaging,BOX,1841,264
+MAT00343,Label Roll Premium-343,Packaging,KG,949,961
+MAT00344,Valve Premium-344,Mechanical,ROLL,5938,1140
+MAT00345,Valve Pro-345,Mechanical,SET,17941,2302
+MAT00346,Shredder Standard-346,Office,SET,11635,2397
+MAT00347,Dye Industrial-347,Chemicals,KG,1310,3371
+MAT00348,Monitor Standard-348,Electronics,LTR,70451,1198
+MAT00349,Glass Sheet HD-349,Raw Materials,ROLL,17038,1164
+MAT00350,Whiteboard Basic-350,Office,ROLL,7505,618
+MAT00351,Copper Wire Basic-351,Raw Materials,BOX,23764,3023
+MAT00352,Pouch Premium-352,Packaging,PCS,1829,763
+MAT00353,Clay Premium-353,Raw Materials,KG,27072,4378
+MAT00354,Pallet Basic-354,Packaging,MTR,1063,2199
+MAT00355,Resin Premium-355,Chemicals,LTR,4837,3975
+MAT00356,Solvent Pro-356,Chemicals,KG,5329,3764
+MAT00357,Server Standard-357,Electronics,DRUM,124673,5
+MAT00358,Pallet Standard-358,Packaging,BOX,375,2244
+MAT00359,UPS Industrial-359,Electronics,KG,102476,1355
+MAT00360,Keyboard Industrial-360,Electronics,MTR,117520,747
+MAT00361,Copper Wire Pro-361,Raw Materials,MTR,16624,638
+MAT00362,Flange HD-362,Mechanical,DRUM,804,66
+MAT00363,Glass Sheet Plus-363,Raw Materials,ROLL,23742,1082
+MAT00364,Bubble Wrap HD-364,Packaging,ROLL,232,839
+MAT00365,UPS Premium-365,Electronics,BOX,40947,3135
+MAT00366,Gasket Plus-366,Mechanical,PCS,20498,1344
+MAT00367,Tape HD-367,Packaging,LTR,1933,3372
+MAT00368,Desk HD-368,Office,KG,14789,823
+MAT00369,Bearing Basic-369,Mechanical,SET,14570,2576
+MAT00370,Valve Industrial-370,Mechanical,KG,8631,4533
+MAT00371,Scanner Industrial-371,Office,PCS,13991,2471
+MAT00372,Bolt Set HD-372,Mechanical,ROLL,10184,447
+MAT00373,Shaft Basic-373,Mechanical,KG,8399,4092
+MAT00374,Plastic Pellet Plus-374,Raw Materials,PCS,12832,2592
+MAT00375,Gear Basic-375,Mechanical,SET,18403,1415
+MAT00376,Bubble Wrap Pro-376,Packaging,KG,78,2147
+MAT00377,Steel Pipe Pro-377,Mechanical,ROLL,17100,2346
+MAT00378,Sand Basic-378,Raw Materials,ROLL,23996,3295
+MAT00379,SSD Standard-379,Electronics,BOX,26914,2538
+MAT00380,SSD HD-380,Electronics,LTR,145611,2676
+MAT00381,Crate Plus-381,Packaging,BOX,1480,3583
+MAT00382,Rubber Block Pro-382,Raw Materials,MTR,3825,3559
+MAT00383,Webcam Pro-383,Electronics,BOX,51044,978
+MAT00384,Router Pro-384,Electronics,LTR,135131,2840
+MAT00385,Shredder Industrial-385,Office,LTR,6192,1039
+MAT00386,Timber Log Plus-386,Raw Materials,PCS,11977,3517
+MAT00387,Base Plus-387,Chemicals,BOX,6035,4723
+MAT00388,Copper Wire Advanced-388,Raw Materials,DRUM,17737,2950
+MAT00389,Webcam Standard-389,Electronics,SET,46237,2089
+MAT00390,RAM Plus-390,Electronics,MTR,138385,21
+MAT00391,Laptop HD-391,Electronics,PCS,128670,2981
+MAT00392,Shrink Film Standard-392,Packaging,PCS,1182,3435
+MAT00393,Motor HD-393,Mechanical,ROLL,24102,2620
+MAT00394,Adhesive Premium-394,Chemicals,KG,4312,431
+MAT00395,Valve Pro-395,Mechanical,ROLL,2758,3810
+MAT00396,Resin Premium-396,Chemicals,KG,4730,3741
+MAT00397,UPS HD-397,Electronics,BOX,84668,1987
+MAT00398,Tape Advanced-398,Packaging,MTR,1550,4477
+MAT00399,Gasket Pro-399,Mechanical,ROLL,1283,1908
+MAT00400,Marker Set Pro-400,Office,SET,123,3082
+MAT00401,Timber Log Plus-401,Raw Materials,MTR,18360,1951
+MAT00402,Pouch Pro-402,Packaging,LTR,1507,2292
+MAT00403,Laptop HD-403,Electronics,ROLL,102646,3755
+MAT00404,Copper Wire Plus-404,Raw Materials,LTR,21880,3230
+MAT00405,RAM Pro-405,Electronics,ROLL,39264,1939
+MAT00406,Resin Premium-406,Chemicals,ROLL,5940,2672
+MAT00407,Acid Industrial-407,Chemicals,MTR,811,1660
+MAT00408,Flange Plus-408,Mechanical,LTR,3962,1346
+MAT00409,Pouch Premium-409,Packaging,ROLL,297,4390
+MAT00410,Coating Advanced-410,Chemicals,BOX,3995,2170
+MAT00411,Server Standard-411,Electronics,BOX,15572,1761
+MAT00412,Lubricant Plus-412,Chemicals,MTR,3114,3246
+MAT00413,Paper Ream Industrial-413,Office,BOX,13536,1424
+MAT00414,Keyboard Advanced-414,Electronics,MTR,29831,3785
+MAT00415,Router Plus-415,Electronics,PCS,21166,1820
+MAT00416,Valve Basic-416,Mechanical,SET,22988,688
+MAT00417,Scanner Industrial-417,Office,KG,457,528
+MAT00418,Shaft Standard-418,Mechanical,KG,11364,1003
+MAT00419,Webcam Pro-419,Electronics,LTR,118549,3235
+MAT00420,Cardboard Box Basic-420,Packaging,ROLL,403,2899
+MAT00421,Gasket Industrial-421,Mechanical,BOX,15114,1217
+MAT00422,RAM HD-422,Electronics,BOX,135781,3375
+MAT00423,Desk Pro-423,Office,KG,4683,3137
+MAT00424,Gear HD-424,Mechanical,MTR,21168,4453
+MAT00425,Keyboard Premium-425,Electronics,DRUM,147742,3970
+MAT00426,Dye Premium-426,Chemicals,ROLL,2415,1473
+MAT00427,UPS HD-427,Electronics,PCS,78644,479
+MAT00428,Drum Premium-428,Packaging,MTR,376,820
+MAT00429,Valve Industrial-429,Mechanical,PCS,7689,4716
+MAT00430,Tape Standard-430,Packaging,LTR,534,4853
+MAT00431,Catalyst Pro-431,Chemicals,SET,7962,4650
+MAT00432,Stapler HD-432,Office,DRUM,8982,2531
+MAT00433,Shaft Pro-433,Mechanical,KG,2340,1905
+MAT00434,File Cabinet Pro-434,Office,DRUM,111,2717
+MAT00435,File Cabinet Standard-435,Office,SET,11846,1453
+MAT00436,Solvent Pro-436,Chemicals,LTR,5005,1160
+MAT00437,SSD Premium-437,Electronics,KG,102934,3240
+MAT00438,Printer Ink Premium-438,Office,BOX,5385,1117
+MAT00439,Gear Advanced-439,Mechanical,SET,6208,4603
+MAT00440,Plastic Pellet Premium-440,Raw Materials,MTR,22808,4824
+MAT00441,Gear Industrial-441,Mechanical,BOX,4672,1455
+MAT00442,Iron Ore Basic-442,Raw Materials,PCS,6966,4934
+MAT00443,Dye HD-443,Chemicals,KG,7873,4064
+MAT00444,Motor Plus-444,Mechanical,MTR,11864,2617
+MAT00445,Bearing Premium-445,Mechanical,DRUM,873,2172
+MAT00446,Valve Plus-446,Mechanical,SET,8910,885
+MAT00447,Iron Ore Pro-447,Raw Materials,ROLL,15359,3437
+MAT00448,Gear Advanced-448,Mechanical,ROLL,12009,4473
+MAT00449,Bubble Wrap Advanced-449,Packaging,MTR,383,3696
+MAT00450,Laptop Industrial-450,Electronics,PCS,88549,2139
+MAT00451,Server Premium-451,Electronics,LTR,103424,1318
+MAT00452,Copper Wire Plus-452,Raw Materials,SET,20465,3954
+MAT00453,Iron Ore Basic-453,Raw Materials,LTR,20900,3556
+MAT00454,Steel Pipe Plus-454,Mechanical,SET,7235,1556
+MAT00455,Drum Industrial-455,Packaging,BOX,659,1945
+MAT00456,Laptop Basic-456,Electronics,DRUM,45262,446
+MAT00457,Solvent Basic-457,Chemicals,KG,2612,4916
+MAT00458,Pallet Plus-458,Packaging,PCS,473,1399
+MAT00459,Timber Log Plus-459,Raw Materials,DRUM,28648,946
+MAT00460,Polymer Advanced-460,Chemicals,DRUM,7530,2170
+MAT00461,SSD Basic-461,Electronics,LTR,102260,3124
+MAT00462,Lubricant Advanced-462,Chemicals,PCS,2356,3602
+MAT00463,Label Roll HD-463,Packaging,BOX,1205,504
+MAT00464,Bearing Plus-464,Mechanical,SET,18242,3391
+MAT00465,File Cabinet Pro-465,Office,ROLL,13508,4280
+MAT00466,Drum Advanced-466,Packaging,MTR,1025,2448
+MAT00467,Keyboard Pro-467,Electronics,LTR,36531,3678
+MAT00468,Gasket HD-468,Mechanical,MTR,4634,349
+MAT00469,Bubble Wrap Basic-469,Packaging,MTR,1734,1211
+MAT00470,Whiteboard Premium-470,Office,KG,1525,3179
+MAT00471,Chair Premium-471,Office,BOX,8614,3753
+MAT00472,RAM Basic-472,Electronics,KG,113643,1225
+MAT00473,Flange Plus-473,Mechanical,KG,18938,827
+MAT00474,Base Premium-474,Chemicals,ROLL,2363,3137
+MAT00475,Clay Advanced-475,Raw Materials,PCS,6642,2256
+MAT00476,Shrink Film Basic-476,Packaging,PCS,860,2715
+MAT00477,Rubber Block Pro-477,Raw Materials,DRUM,9800,3051
+MAT00478,UPS Industrial-478,Electronics,BOX,78491,4027
+MAT00479,Copper Wire HD-479,Raw Materials,LTR,10846,3629
+MAT00480,Resin Basic-480,Chemicals,KG,1739,3618
+MAT00481,Gear Advanced-481,Mechanical,SET,2341,4221
+MAT00482,Bearing Industrial-482,Mechanical,ROLL,4944,4294
+MAT00483,Paper Ream Standard-483,Office,MTR,14438,1644
+MAT00484,Switch Pro-484,Electronics,DRUM,18253,2952
+MAT00485,Rubber Block Industrial-485,Raw Materials,SET,27984,3802
+MAT00486,Chair Plus-486,Office,PCS,4063,3051
+MAT00487,Crate Advanced-487,Packaging,LTR,1832,3887
+MAT00488,Shredder Premium-488,Office,SET,2779,2118
+MAT00489,Copper Wire Industrial-489,Raw Materials,PCS,13666,406
+MAT00490,Flange HD-490,Mechanical,MTR,21713,1844
+MAT00491,Rubber Block Industrial-491,Raw Materials,ROLL,17819,164
+MAT00492,Iron Ore Advanced-492,Raw Materials,LTR,22213,1418
+MAT00493,Paper Ream HD-493,Office,BOX,10067,2502
+MAT00494,Timber Log Basic-494,Raw Materials,ROLL,28904,2856
+MAT00495,Label Roll HD-495,Packaging,DRUM,668,4265
+MAT00496,Chair Plus-496,Office,PCS,8480,3065
+MAT00497,Scanner Industrial-497,Office,BOX,11313,885
+MAT00498,Bubble Wrap Premium-498,Packaging,BOX,1361,2663
+MAT00499,Resin Industrial-499,Chemicals,MTR,1428,4237
+MAT00500,Steel Pipe Basic-500,Mechanical,SET,22807,1146

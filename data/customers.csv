@@ -1,0 +1,101 @@
+customer_id,customer_name,industry,customer_tier,region,credit_limit,since_year
+CUST0001,Kestrel Corp 001,Manufacturing,Silver,South India,250000,2012
+CUST0002,Lumen Corp 002,IT Services,Platinum,West India,100000,2010
+CUST0003,Bluepeak Solutions 003,Automotive,Silver,North India,2000000,2013
+CUST0004,Lumen Technologies 004,Textiles,Gold,Central India,500000,2022
+CUST0005,Northgate Industries 005,Pharmaceuticals,Silver,East India,500000,2012
+CUST0006,Deltrix Systems 006,Retail,Platinum,North India,500000,2015
+CUST0007,Juniper Enterprises 007,Manufacturing,Silver,Central India,100000,2016
+CUST0008,Bluepeak Technologies 008,Electronics,Bronze,Central India,500000,2019
+CUST0009,Deltrix Corp 009,Manufacturing,Silver,East India,100000,2013
+CUST0010,Northgate Corp 010,Textiles,Gold,East India,250000,2015
+CUST0011,Fenmore Solutions 011,Electronics,Silver,North India,2000000,2020
+CUST0012,Corvana Technologies 012,Automotive,Gold,West India,500000,2020
+CUST0013,Lumen Technologies 013,Automotive,Silver,North India,250000,2010
+CUST0014,Meridian Systems 014,Textiles,Gold,South India,2000000,2021
+CUST0015,Fenmore Solutions 015,Construction,Silver,West India,250000,2014
+CUST0016,Corvana Solutions 016,IT Services,Silver,Central India,1000000,2019
+CUST0017,Granite Systems 017,Automotive,Bronze,South India,2000000,2017
+CUST0018,Bluepeak Industries 018,Retail,Gold,South India,1000000,2019
+CUST0019,Bluepeak Group 019,Textiles,Silver,West India,2000000,2014
+CUST0020,Ironwood Industries 020,Retail,Silver,Central India,500000,2022
+CUST0021,Kestrel Systems 021,Retail,Gold,South India,1000000,2010
+CUST0022,Lumen Enterprises 022,IT Services,Bronze,Central India,100000,2020
+CUST0023,Everwell Technologies 023,Energy,Gold,East India,250000,2018
+CUST0024,Meridian Technologies 024,Manufacturing,Silver,West India,100000,2011
+CUST0025,Orion Systems 025,Electronics,Gold,South India,2000000,2011
+CUST0026,Bluepeak Works 026,Retail,Bronze,Central India,250000,2012
+CUST0027,Kestrel Works 027,IT Services,Gold,Central India,2000000,2016
+CUST0028,Deltrix Technologies 028,Automotive,Silver,West India,500000,2017
+CUST0029,Orion Technologies 029,Construction,Gold,South India,100000,2015
+CUST0030,Asterion Technologies 030,Automotive,Silver,North India,100000,2021
+CUST0031,Kestrel Industries 031,Automotive,Platinum,North India,500000,2011
+CUST0032,Ironwood Solutions 032,Electronics,Silver,South India,2000000,2012
+CUST0033,Lumen Works 033,Automotive,Bronze,West India,250000,2011
+CUST0034,Bluepeak Group 034,FMCG,Silver,West India,100000,2020
+CUST0035,Kestrel Corp 035,Manufacturing,Silver,East India,100000,2013
+CUST0036,Deltrix Solutions 036,IT Services,Silver,West India,250000,2014
+CUST0037,Helix Solutions 037,Retail,Silver,Central India,100000,2010
+CUST0038,Kestrel Technologies 038,Manufacturing,Bronze,South India,250000,2016
+CUST0039,Helix Works 039,Automotive,Bronze,North India,250000,2016
+CUST0040,Asterion Group 040,Electronics,Bronze,West India,500000,2016
+CUST0041,Lumen Technologies 041,Construction,Gold,East India,250000,2010
+CUST0042,Juniper Technologies 042,Manufacturing,Silver,North India,100000,2019
+CUST0043,Helix Technologies 043,IT Services,Gold,Central India,100000,2012
+CUST0044,Bluepeak Corp 044,Automotive,Silver,Central India,250000,2019
+CUST0045,Juniper Industries 045,Energy,Platinum,Central India,2000000,2018
+CUST0046,Fenmore Enterprises 046,Automotive,Silver,East India,250000,2014
+CUST0047,Granite Ltd 047,Electronics,Silver,North India,100000,2017
+CUST0048,Juniper Corp 048,Retail,Silver,Central India,500000,2012
+CUST0049,Orion Systems 049,Retail,Bronze,East India,500000,2012
+CUST0050,Helix Technologies 050,Electronics,Silver,Central India,100000,2020
+CUST0051,Northgate Technologies 051,Electronics,Bronze,North India,250000,2014
+CUST0052,Bluepeak Corp 052,IT Services,Gold,East India,2000000,2013
+CUST0053,Lumen Systems 053,Automotive,Silver,East India,2000000,2017
+CUST0054,Everwell Industries 054,Retail,Silver,East India,100000,2010
+CUST0055,Fenmore Ltd 055,Electronics,Gold,West India,2000000,2021
+CUST0056,Granite Technologies 056,Manufacturing,Gold,South India,2000000,2010
+CUST0057,Northgate Systems 057,Energy,Silver,West India,250000,2010
+CUST0058,Everwell Systems 058,Manufacturing,Bronze,South India,250000,2020
+CUST0059,Bluepeak Systems 059,IT Services,Bronze,West India,2000000,2021
+CUST0060,Corvana Solutions 060,Pharmaceuticals,Bronze,South India,1000000,2010
+CUST0061,Corvana Systems 061,Textiles,Bronze,South India,500000,2012
+CUST0062,Meridian Corp 062,Textiles,Bronze,West India,250000,2013
+CUST0063,Northgate Works 063,FMCG,Gold,South India,250000,2010
+CUST0064,Kestrel Solutions 064,Textiles,Gold,North India,500000,2015
+CUST0065,Kestrel Technologies 065,Textiles,Silver,Central India,500000,2010
+CUST0066,Bluepeak Enterprises 066,Pharmaceuticals,Silver,East India,100000,2011
+CUST0067,Juniper Group 067,FMCG,Silver,East India,1000000,2019
+CUST0068,Ironwood Corp 068,Textiles,Bronze,South India,500000,2010
+CUST0069,Lumen Group 069,Manufacturing,Silver,Central India,250000,2015
+CUST0070,Granite Corp 070,FMCG,Silver,North India,500000,2018
+CUST0071,Everwell Group 071,FMCG,Silver,East India,2000000,2012
+CUST0072,Deltrix Group 072,Textiles,Silver,South India,2000000,2019
+CUST0073,Everwell Group 073,IT Services,Bronze,East India,500000,2013
+CUST0074,Granite Systems 074,Construction,Silver,South India,2000000,2017
+CUST0075,Meridian Ltd 075,Retail,Gold,Central India,500000,2011
+CUST0076,Northgate Solutions 076,Electronics,Gold,South India,250000,2010
+CUST0077,Asterion Solutions 077,Construction,Silver,North India,1000000,2016
+CUST0078,Orion Solutions 078,Textiles,Silver,South India,250000,2020
+CUST0079,Lumen Industries 079,Retail,Bronze,South India,250000,2022
+CUST0080,Lumen Technologies 080,Construction,Platinum,South India,100000,2017
+CUST0081,Corvana Works 081,IT Services,Bronze,Central India,500000,2022
+CUST0082,Orion Works 082,Energy,Bronze,Central India,1000000,2018
+CUST0083,Helix Ltd 083,Construction,Silver,South India,500000,2022
+CUST0084,Meridian Technologies 084,Construction,Silver,East India,1000000,2011
+CUST0085,Lumen Enterprises 085,Automotive,Gold,East India,2000000,2011
+CUST0086,Corvana Ltd 086,Automotive,Silver,South India,250000,2011
+CUST0087,Granite Group 087,FMCG,Silver,West India,100000,2013
+CUST0088,Northgate Group 088,Textiles,Bronze,Central India,100000,2022
+CUST0089,Juniper Group 089,Construction,Platinum,East India,500000,2022
+CUST0090,Granite Group 090,IT Services,Silver,Central India,2000000,2013
+CUST0091,Helix Solutions 091,Electronics,Silver,North India,1000000,2015
+CUST0092,Kestrel Group 092,Pharmaceuticals,Bronze,South India,2000000,2018
+CUST0093,Asterion Group 093,Energy,Silver,North India,100000,2020
+CUST0094,Granite Ltd 094,Construction,Gold,East India,1000000,2015
+CUST0095,Deltrix Works 095,FMCG,Gold,West India,500000,2022
+CUST0096,Northgate Group 096,Electronics,Bronze,West India,100000,2021
+CUST0097,Ironwood Industries 097,FMCG,Gold,North India,100000,2022
+CUST0098,Asterion Solutions 098,Automotive,Bronze,Central India,250000,2013
+CUST0099,Corvana Works 099,Retail,Silver,South India,1000000,2021
+CUST0100,Everwell Systems 100,Pharmaceuticals,Silver,North India,250000,2014

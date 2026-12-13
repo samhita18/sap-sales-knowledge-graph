@@ -1,0 +1,51 @@
+vendor_id,vendor_name,country,vendor_category,rating,since_year
+VEND0001,Supreme Supplies 001,Japan,Electronics,4.2,2017
+VEND0002,National Traders 002,Netherlands,Packaging,4.4,2012
+VEND0003,Excel Hub 003,Germany,Electronics,4.6,2006
+VEND0004,Allied Wholesale 004,South Korea,Chemicals,3.1,2015
+VEND0005,Pioneer Agencies 005,Germany,Electronics,3.9,2016
+VEND0006,Metro Distributors 006,Taiwan,Raw Materials,3.4,2013
+VEND0007,Allied Agencies 007,Italy,Office,3.9,2013
+VEND0008,National Traders 008,Japan,Chemicals,4.8,2012
+VEND0009,Supreme Hub 009,Taiwan,Packaging,3.7,2020
+VEND0010,Apex Agencies 010,USA,Chemicals,3.7,2013
+VEND0011,Excel Hub 011,Japan,Chemicals,4.1,2011
+VEND0012,National Wholesale 012,Italy,Electronics,4.1,2012
+VEND0013,Metro Agencies 013,Italy,Raw Materials,4.6,2007
+VEND0014,National Wholesale 014,USA,Chemicals,3.6,2016
+VEND0015,Allied Depot 015,South Korea,Packaging,3.9,2015
+VEND0016,Metro Imports 016,Japan,Chemicals,3.5,2008
+VEND0017,National Trading Co 017,Germany,Raw Materials,4.5,2010
+VEND0018,National Agencies 018,Japan,Mechanical,4.4,2014
+VEND0019,National Imports 019,USA,Electronics,3.7,2014
+VEND0020,Allied Distributors 020,Japan,Electronics,3.1,2006
+VEND0021,Excel Distributors 021,Italy,Office,3.2,2005
+VEND0022,Excel Agencies 022,Italy,Office,3.9,2010
+VEND0023,Excel Agencies 023,Germany,Electronics,4.6,2017
+VEND0024,Prime Hub 024,India,Packaging,3.3,2014
+VEND0025,National Traders 025,France,Electronics,4.5,2012
+VEND0026,Pioneer Agencies 026,Italy,Office,3.6,2018
+VEND0027,Supreme Hub 027,India,Chemicals,4.2,2008
+VEND0028,National Imports 028,Germany,Mechanical,3.3,2010
+VEND0029,Prime Distributors 029,India,Office,3.8,2020
+VEND0030,Global Exports 030,Japan,Chemicals,4.4,2019
+VEND0031,National Imports 031,Netherlands,Electronics,4.3,2011
+VEND0032,Prime Depot 032,USA,Packaging,4.3,2013
+VEND0033,Prime Supplies 033,China,Mechanical,4.6,2014
+VEND0034,Prime Agencies 034,Japan,Packaging,4.4,2013
+VEND0035,Allied Agencies 035,Italy,Office,3.2,2006
+VEND0036,United Hub 036,Japan,Packaging,3.1,2012
+VEND0037,Supreme Hub 037,India,Raw Materials,5.0,2013
+VEND0038,Global Distributors 038,Italy,Office,4.0,2019
+VEND0039,Apex Hub 039,Taiwan,Chemicals,4.3,2020
+VEND0040,Metro Trading Co 040,Taiwan,Electronics,3.7,2008
+VEND0041,United Wholesale 041,Italy,Mechanical,3.6,2017
+VEND0042,Global Agencies 042,Germany,Office,3.6,2015
+VEND0043,Pioneer Depot 043,India,Electronics,4.3,2019
+VEND0044,Global Exports 044,France,Packaging,3.7,2020
+VEND0045,Metro Supplies 045,USA,Raw Materials,3.5,2009
+VEND0046,Metro Agencies 046,Germany,Chemicals,3.1,2012
+VEND0047,Apex Imports 047,France,Raw Materials,3.0,2018
+VEND0048,National Traders 048,Italy,Electronics,4.9,2009
+VEND0049,Excel Depot 049,Japan,Packaging,3.8,2020
+VEND0050,National Agencies 050,France,Packaging,3.3,2011
