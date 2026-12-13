@@ -1,8 +1,7 @@
 # SAP Sales Knowledge Graph: ask business questions in plain English
 
-Ask *"Which Platinum customers in South India have unpaid invoices?"* and get an answer. An LLM translates the question into a **Cypher** query, the query runs on a **Neo4j** knowledge graph of SAP-style sales data, and the LLM turns the returned rows into a short business answer. The app shows the question, the generated Cypher and the raw rows alongside the answer, so every answer can be checked.
+An LLM translates the question into a **Cypher** query, the query runs on a **Neo4j** knowledge graph of SAP-style sales data, and the LLM turns the returned rows into a short business answer. The app shows the question, the generated Cypher and the raw rows alongside the answer, so every answer can be checked.
 
-*Proof of concept built during my AI internship. All data is synthetic, produced by the generator in this repo.*
 
 ## How it works
 
