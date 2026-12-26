@@ -1,6 +1,5 @@
-streamlit
-neo4j
-groq
-anthropic
+streamlit>=1.50
+neo4j>=5.20
+groq>=0.13
 python-dotenv
 pandas
